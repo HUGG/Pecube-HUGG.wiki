@@ -27,20 +27,6 @@ Version 3 of Pecube benefited from the help of many, including Xavier Robert, Cl
 ### Directory structure
 The general directory structure and file locations for Pecube-HUGG v0.2 is below.
 
-+-- _includes
-|   +-- footer.html
-|   +-- header.html
-+-- _layouts
-|   +-- default.html
-|   +-- post.html
-+-- _posts
-|   +-- 2007-10-29-why-every-programmer-should-play-nethack.textile
-|   +-- 2009-04-26-barcamp-boston-4-roundup.textile
-+-- _data
-|   +-- members.yml
-+-- _site
-+-- index.html
-
     pecube-hugg/
     +-- NA/
     |   +-- na.in
