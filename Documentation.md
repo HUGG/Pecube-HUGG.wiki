@@ -1,7 +1,7 @@
 ## Contents
 This is the online version of the Pecube-HUGG documentation. You can navigate to various sections using the links below.
 
-1. General introduction to Pecube and Pecube-HUGG
+1. [General introduction to Pecube and Pecube-HUGG](### General introduction to Pecube and Pecube-HUGG)
 2. Directory structure
 3. Compiling and running Pecube-HUGG
 4. Input files
@@ -10,6 +10,7 @@ This is the online version of the Pecube-HUGG documentation. You can navigate to
 7. Available thermochronometers
 8. Output
 9. Data inversion or Neighbourhood Algorithm mode
+
 ---
 
 ### General introduction to Pecube and Pecube-HUGG
