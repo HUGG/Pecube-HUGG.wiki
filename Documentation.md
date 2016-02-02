@@ -27,40 +27,54 @@ Version 3 of Pecube benefited from the help of many, including Xavier Robert, Cl
 ### Directory structure
 The general directory structure and file locations for Pecube-HUGG v0.2 is below.
 
++-- _includes
+|   +-- footer.html
+|   +-- header.html
++-- _layouts
+|   +-- default.html
+|   +-- post.html
++-- _posts
+|   +-- 2007-10-29-why-every-programmer-should-play-nethack.textile
+|   +-- 2009-04-26-barcamp-boston-4-roundup.textile
++-- _data
+|   +-- members.yml
++-- _site
++-- index.html
+
     pecube-hugg/
-    |-NA/
-    | |-na.in
-    |-README
-    |-README.md
-    |-RUN01
-    | |-README
-    |-VTK
-    | |-README
-    |-bin/
-    | |-Cascade2Pecube
-    | |-Pecube
-    | |-ShowNA
-    | |-Test
-    | |-Vtk
-    | |-run.sh
-    |-cascade_output/
-    | |-connectivity
-    | |-geometry
-    | |-topography
-    | |-uplift
-    |-data/
-    | |-West-Bhutan-bedrock-ages.txt
-    | |-West-Bhutan-topography-500m.txt
-    |-doc/
-    | |-UserGuide.pdf
-    | |-...
-    |-input/
-    | |-fault_parameters.txt
-    | |-topo_parameters.txt
-    |-source/
-    | |-Pecube.f90
-    | |-...
-    |-tarngo.sh
+    +-- NA/
+    |   +-- na.in
+    +-- README
+    +-- README.md
+    +-- RUN01/
+    |   +-- README
+    +-- VTK/
+    |   +-- README
+    +-- bin/
+    |   +-- Cascade2Pecube
+    |   +-- Pecube
+    |   +-- ShowNA
+    |   +-- Test
+    |   +-- Vtk
+    |   +-- run.sh
+    +-- cascade_output/
+    |   +-- connectivity
+    |   +-- geometry
+    |   +-- topography
+    |   +-- uplift
+    +-- data/
+    |   +-- West-Bhutan-bedrock-ages.txt
+    |   +-- West-Bhutan-topography-500m.txt
+    +-- doc/
+    |   +-- UserGuide.pdf
+    |   +-- ...
+    +-- input/
+    |   +-- fault_parameters.txt
+    |   +-- topo_parameters.txt
+    +-- source/
+    |   +-- Pecube.f90
+    |   +-- ...
+    +-- tarngo.sh
 
 To better organize the use of Pecube, a directory structure has been adopted that separates the various components into subdirectories: `input`, `output`, `VTK files`, `source code`, `data`, etc.
 
